@@ -3,9 +3,11 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import dbConnection from './bd.js'
 import dotenv from 'dotenv'
+
 dotenv.config()
 const app = express()
 const PORT = process.env.PORT || 3200
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const baseDir = path.join(__dirname, 'templates')
 
@@ -32,7 +34,6 @@ app.post('/cadastrar/pets', async (req, res) => {
         res.status(400).json({ erro: e.message })
     }
 })
-
 // API - Listagem Geral
 app.get(['/consultar/pets', '/consultar/pets/:id'], async (req, res) => {
     try {

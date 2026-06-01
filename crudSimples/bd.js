@@ -11,5 +11,4 @@ const dbConnection = async () => {
   })
   return connection
 }
-
 export default dbConnection

@@ -5,7 +5,6 @@ import { lerJSON, salvarJSON } from './rwjson.js'
 
 const arquivo = 'cadastro.json'
 const app = express()
-
 const PORTA = '3000'
 
 //  __dirname para ES Modules
@@ -47,7 +46,6 @@ app.get('/registros', async (req, res) => {
 
 // Medware para carregar página de erro
 app.use((req, res)=>res.sendFile(path.join(baseDir, 'pg404.html')))
-
 
 //Inicia o serviço HTTP
 app.listen(PORTA, ()=>console.log(`Servidor rodando em http://localhost:${PORTA}`))
