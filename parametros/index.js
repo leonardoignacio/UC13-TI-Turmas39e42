@@ -1,17 +1,13 @@
 import express from 'express' //configurar "type": "module" em package.json 
 const app = express()
-
 const PORTA = '3000'
 
 //Rota raiz
 app.get('/', (req, res)=>res.send('<h1 style="color:blue">Olá Mundo</h1>'))
-
 //Rota Bem Vindo
 app.get(['/bemvindo','/bemvindo/:nome'], (req, res)=>{ // parâmetros opcionais
-    
     let { nome='' } = req.params
     res.send(`<p>Olá ${nome} seja bem vindo!!!!</p>`)
-
 })
 
 //Inicia o serviço HTTP
