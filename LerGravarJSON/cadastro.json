@@ -1,0 +1,16 @@
+[
+    {
+        "nome": "Jão",
+        "email": "dani@teste.com",
+        "senha": "1234",
+        "caminho": "Jedi",
+        "personagem": "Dart Vader"
+    },
+    {
+        "nome": "Joaquim",
+        "email": "dani@teste.com",
+        "senha": "102030",
+        "caminho": "Sith",
+        "personagem": "Dart Vader"
+    }
+]
